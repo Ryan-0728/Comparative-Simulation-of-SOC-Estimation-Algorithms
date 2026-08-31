@@ -24,7 +24,7 @@
 
 ## SOC 估算对比（核心结果）
 
-![SOC 估算对比](output/fig3_SOC对比.png)
+<img width="1500" height="1050" alt="fig3_SOC对比" src="https://github.com/user-attachments/assets/cf938788-ecc4-4066-8ce9-57274a95bb63" />
 
 上图：真值 SOC（黑）、安时积分法（橙）、EKF（绿虚线）。
 下图：两种算法的 SOC 估算误差随时间变化。
@@ -59,21 +59,21 @@ V_t = OCV(SOC) - I·R0 - U1 - U2
 
 ### 4. EKF 内部行为分析
 
-![EKF 分析](output/fig4_EKF分析.png)
+<img width="1500" height="975" alt="fig4_EKF分析" src="https://github.com/user-attachments/assets/b560aa0b-3309-445c-89f0-434df1f81dfe" />
 
 - 新息序列基本落入 ±3σ 理论界（99.7%），滤波一致；
 - ±3σ 协方差带随时间收敛，反映估计不确定度逐步降低。
 
 ## 模型辨识效果
 
-![模型辨识](output/fig1_模型辨识.png)
+<img width="1650" height="630" alt="fig1_模型辨识" src="https://github.com/user-attachments/assets/c90f8edd-88f1-4602-be2a-2211f5eed6fa" />
 
 - 左：充放电段模型电压（虚线）与实测电压拟合，联合拟合 RMSE ≈ 39.7mV；
 - 右：辨识得到的单调 OCV-SOC 曲线（3.6V ~ 4.2V）。
 
 ## 测试工况
 
-![测试数据](output/fig2_测试数据.png)
+<img width="1500" height="975" alt="fig2_测试数据" src="https://github.com/user-attachments/assets/d8e1666e-409c-4b22-a845-b79588a21c14" />
 
 NASA B0005 第 100 次放电循环：2A 恒流放电至 2.7V 截止，末段静置约 300s。
 
